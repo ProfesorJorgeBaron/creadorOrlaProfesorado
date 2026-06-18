@@ -1,0 +1,45 @@
+# Personal data and private source files
+lista_personal.csv
+fotos_no_encontradas.txt
+Fotos/
+
+# Generated outputs
+orla_generada.png
+orla_generada.*
+output/
+outputs/
+dist/
+build/
+
+# Local backgrounds/assets that may contain private or licensed material
+background.png
+background.*
+
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local editor/OS files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Local runtime/config files
+.env
+.env.*
+*.log
+*.tmp
+*.bak
