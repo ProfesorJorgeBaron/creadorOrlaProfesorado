@@ -1,11 +1,13 @@
 # Personal data and private source files
 lista_personal.csv
+lista_personal copy.csv
 fotos_no_encontradas.txt
 Fotos/
 
 # Generated outputs
 orla_generada.png
 orla_generada.*
+Orlas/
 output/
 outputs/
 dist/
@@ -14,6 +16,8 @@ build/
 # Local backgrounds/assets that may contain private or licensed material
 background.png
 background.*
+Backgrounds/*
+!Backgrounds/.gitkeep
 
 # Python environments and caches
 .venv/
